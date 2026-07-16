@@ -1,0 +1,12 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+work/
+.agents/
+.codex/
+.superpowers/
+outputs/
+*.log
+.DS_Store
+Thumbs.db
